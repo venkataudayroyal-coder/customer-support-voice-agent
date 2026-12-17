@@ -1,0 +1,6 @@
+﻿venv/
+.env
+qdrant_local_db/
+__pycache__/
+*.pyc
+*.mp3
